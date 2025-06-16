@@ -31,7 +31,7 @@ prompt_toolkit==3.0.50
 pure_eval==0.2.3
 pyasn1==0.6.1
 pyasn1_modules==0.4.1
-pydantic==2.11.0a2
+pydantic==2.11.7
 pydantic_core==2.29.0
 Pygments==2.19.1
 PyMuPDF==1.25.3
