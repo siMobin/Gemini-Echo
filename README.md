@@ -1,7 +1,7 @@
 <!-- ## Gemini Echo -->
 <h1  align="center"><a href="https://github.com/siMobin/Gemini-Echo">Gemini Echo</a></h1>
-<img src="https://github.com/siMobin/siMobin/raw/main/animated-flame-01.gif" width="21px" align="left"/>
-<img src="https://github.com/siMobin/siMobin/raw/main/animated-flame-01.gif" width="21px" align="right"/>
+<img src="https://github.com/siMobin/siMobin/raw/main/local/animated-flame-01.gif" width="21px" align="left"/>
+<img src="https://github.com/siMobin/siMobin/raw/main/local/animated-flame-01.gif" width="21px" align="right"/>
 <div style="text-align: center; font-style: italic" align="center" padding="60px">
 <b>Gemini Echo</b> is a conversational AI chatbot that interacts with its user as a <a href="#usage">♀</a> partner <code>(system_instructions)</code>. It can understand and analyze text, images, videos, audio, and documents also it can generate/modify image. Additionally, it has memorization capabilities, allowing it to retain and recall information for the future.
 </div>
@@ -18,6 +18,22 @@
 > ```
 
 ---
+
+<br/>
+
+> [!IMPORTANT]
+>
+> **This repository is no longer actively maintained and has been archived.**
+>
+> - **Reason for archiving:** This project has been superseded by [siMobin/Gemini-Echo_TS](https://github.com/siMobin/Gemini-Echo_TS).
+> - **Successor project:** Please refer to [siMobin/Gemini-Echo_TS](https://github.com/siMobin/Gemini-Echo_TS) for the latest version and ongoing development.
+> - **Support:** No further updates, bug fixes, or support will be provided for this repository.
+>
+> ---
+>
+> See latest deployment [hare](gemini-echo.vercel.app/).
+
+####
 
 **Table of Contents**
 
